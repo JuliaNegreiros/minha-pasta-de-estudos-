@@ -1,0 +1,72 @@
+Boa pergunta! 😃
+
+Em **Java**, `Queue` é uma **interface** da biblioteca de coleções (`java.util`) que representa uma **fila** de elementos, ou seja, uma estrutura de dados em que os itens seguem a ordem de inserção.
+
+👉 O conceito principal é o **FIFO (First In, First Out)** – o primeiro elemento a entrar é o primeiro a sair, como numa fila de banco ou supermercado.
+
+---
+
+### Principais pontos sobre `Queue`:
+
+* Faz parte da **Java Collections Framework**.
+* É uma **interface**, não pode ser instanciada diretamente.
+* Tem várias implementações, como:
+
+  * `LinkedList`
+  * `PriorityQueue`
+  * `ArrayDeque`
+
+---
+
+### Métodos principais:
+
+* `add(e)` → insere um elemento (lança exceção se falhar).
+* `offer(e)` → insere um elemento (retorna `false` se falhar).
+* `remove()` → remove o primeiro elemento (lança exceção se fila vazia).
+* `poll()` → remove o primeiro elemento (retorna `null` se fila vazia).
+* `element()` → pega o primeiro elemento sem remover (lança exceção se vazio).
+* `peek()` → pega o primeiro elemento sem remover (retorna `null` se vazio).
+
+---
+
+### Exemplo simples:
+
+```java
+import java.util.Queue;
+import java.util.LinkedList;
+
+public class ExemploQueue {
+    public static void main(String[] args) {
+        Queue<String> fila = new LinkedList<>();
+
+        // Adicionando elementos
+        fila.add("Pessoa 1");
+        fila.add("Pessoa 2");
+        fila.add("Pessoa 3");
+
+        System.out.println("Fila: " + fila);
+
+        // Pegando o primeiro sem remover
+        System.out.println("Primeiro da fila: " + fila.peek());
+
+        // Removendo (FIFO)
+        System.out.println("Atendido: " + fila.poll());
+        System.out.println("Fila depois: " + fila);
+    }
+}
+```
+
+📌 Saída esperada:
+
+```
+Fila: [Pessoa 1, Pessoa 2, Pessoa 3]
+Primeiro da fila: Pessoa 1
+Atendido: Pessoa 1
+Fila depois: [Pessoa 2, Pessoa 3]
+```
+
+---
+
+⚡ Resumindo: `Queue` em Java é uma **fila de dados** que segue a ordem FIFO, muito usada em **estruturas de algoritmos**, **processamento de tarefas**, **simulações de filas** etc.
+
+Quer que eu te mostre também um exemplo de `Queue` com **PriorityQueue** (fila com prioridade)?

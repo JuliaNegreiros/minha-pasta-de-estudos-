@@ -1,0 +1,12 @@
+ import java.util.Scanner;
+ 
+ public class CelciusToFahrenheit {
+ public static void main (String[] args){
+ Scanner scanner = new Scanner(System.in);
+ System.out.print("Digite a temperatura em Celcius: ");
+ double celcius = scanner.nextDouble();
+ scanner.close();
+ double fahrenheit = (celcius * 9/5) + 32;
+ System.out.println(celcius+ "graus Celcius é igual a "+fahrenheit+" graus Fahrenheit.");
+ }}
+ 
